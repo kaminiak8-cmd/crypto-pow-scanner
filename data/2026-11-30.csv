@@ -1,0 +1,26 @@
+date,coin,name,price,market_cap,volume_24h,commits_90d,authors_90d,score,repo
+2026-11-30,VRSC,Verus,0.221392,17965207,42.81,185,33,339.8235,https://github.com/VerusCoin/VerusCoin
+2026-11-30,FIRO,Firo,0.633498,12236789,101118.0,68,9,50.0131,https://github.com/firoorg/firo
+2026-11-30,ERG,Ergo,0.199436,16669794,80418.0,137,5,41.0923,https://github.com/ergoplatform/ergo
+2026-11-30,CKB,Nervos Network,0.00081798,40906455,4612476.0,45,7,7.7005,https://github.com/nervosnetwork/ckb
+2026-11-30,ZANO,Zano,3.17,49231005,760360.0,126,3,7.6781,https://github.com/hyle-team/zano
+2026-11-30,DCR,Decred,10.15,179729575,438551.0,116,10,6.4541,https://github.com/decred/dcrd
+2026-11-30,ARRR,Pirate Chain,0.112316,22062200,369153.0,46,2,4.17,https://github.com/PirateNetwork/pirate
+2026-11-30,PPC,Peercoin,0.29443,9002041,119.63,9,3,2.9993,https://github.com/peercoin/peercoin
+2026-11-30,MWC,MimbleWimbleCoin,6.05,66674122,13899.33,57,3,2.5647,https://github.com/mwcproject/mwc-node
+2026-11-30,DASH,Dash,35.42,455783189,26700586.0,208,5,2.2818,https://github.com/dashpay/tenderdash
+2026-11-30,XVG,Verge,0.0014719,24314400,737310.0,26,2,2.1387,https://github.com/vergecurrency/verge
+2026-11-30,XMR,Monero,382.47,7204639554,59423456.0,500,28,1.9432,https://github.com/monero-project/monero
+2026-11-30,QRL,Quantum Resistant Ledger,0.912792,71557944,28156.0,32,3,1.3416,https://github.com/theQRL/QRL
+2026-11-30,PEARL,Pearl,1.69,668970297,15542598.0,46,7,0.4813,https://github.com/pearl-research-labs/pearl
+2026-11-30,DGB,DigiByte,0.0025216,46825748,1980677.0,4,2,0.1708,https://github.com/DigiByte-Core/DGBio
+2026-11-30,BDX,Beldex,0.05837,459525078,5914158.0,15,4,0.1306,https://github.com/Beldex-Coin/beldex
+2026-11-30,ETC,Ethereum Classic,5.69,906271583,15082246.0,28,4,0.1236,https://github.com/ethereumclassic/ethereumclassic.github.io
+2026-11-30,BSV,Bitcoin SV,14.22,286118897,5505365.0,9,1,0.0315,https://github.com/bitcoin-sv/bitcoin-sv
+2026-11-30,DOGE,Dogecoin,0.058125,9124481415,427410867.0,32,8,0.0281,https://github.com/dogecoin/dogecoin
+2026-11-30,BTC,Bitcoin,58955.0,1186032509582,27916311420.0,500,48,0.0202,https://github.com/bitcoin/bitcoin
+2026-11-30,LTC,Litecoin,43.02,3350779048,165884225.0,13,2,0.0078,https://github.com/litecoin-project/litecoin
+2026-11-30,KAS,Kaspa,0.02565405,714099533,5513814.0,0,0,0.0,https://github.com/kaspanet/kaspad
+2026-11-30,BCH,Bitcoin Cash,208.94,4204265973,126951654.0,0,0,0.0,https://github.com/bitcoincashorg/bitcoincash.org
+2026-11-30,ZEC,Zcash,774.76,13230723669,800459493.0,0,0,0.0,https://github.com/zcash/zcash
+2026-11-30,RVN,Ravencoin,0.00082481,13684622,2291155.0,0,0,0.0,https://github.com/RavenProject/Ravencoin
