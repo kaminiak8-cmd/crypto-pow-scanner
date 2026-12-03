@@ -1039,5 +1039,29 @@
   "sources": [
    "new_projects"
   ]
+ },
+ "evil1morty/antibot": {
+  "first_seen": "2026-12-03",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "Seven-Fortunas/7fchain": {
+  "first_seen": "2026-12-03",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "catachresis-colloquium/POW-the-Game": {
+  "first_seen": "2026-12-03",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "gideonlouw/xyqon": {
+  "first_seen": "2026-12-03",
+  "sources": [
+   "new_projects"
+  ]
  }
 }
