@@ -1063,5 +1063,11 @@
   "sources": [
    "new_projects"
   ]
+ },
+ "mealycpp/verilog-600": {
+  "first_seen": "2026-12-04",
+  "sources": [
+   "new_projects"
+  ]
  }
 }
