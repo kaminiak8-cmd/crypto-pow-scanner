@@ -1069,5 +1069,29 @@
   "sources": [
    "new_projects"
   ]
+ },
+ "reverseSHA256/kasada-full-reverse": {
+  "first_seen": "2026-12-05",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "Blocklechain/blockle": {
+  "first_seen": "2026-12-05",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "compute-verification/verity": {
+  "first_seen": "2026-12-05",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "misecx/mazetrix": {
+  "first_seen": "2026-12-05",
+  "sources": [
+   "new_projects"
+  ]
  }
 }
