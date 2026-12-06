@@ -181,5 +181,8 @@
  "reverseSHA256/kasada-full-reverse": "2026-12-05",
  "Blocklechain/blockle": "2026-12-05",
  "compute-verification/verity": "2026-12-05",
- "misecx/mazetrix": "2026-12-05"
+ "misecx/mazetrix": "2026-12-05",
+ "YOLOW92/pagesift": "2026-12-06",
+ "qubiqoin/qubiqoin": "2026-12-06",
+ "RunTimeAdmin/IronDAG": "2026-12-06"
 }
