@@ -1165,5 +1165,23 @@
   "sources": [
    "new_projects"
   ]
+ },
+ "tc4dy/CVE-2026-105519-PoC-Exploit": {
+  "first_seen": "2026-12-12",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "whoyoujoshin/aether": {
+  "first_seen": "2026-12-12",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "banksythequantLab/agent-coin": {
+  "first_seen": "2026-12-12",
+  "sources": [
+   "early_watch"
+  ]
  }
 }
