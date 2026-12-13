@@ -1183,5 +1183,29 @@
   "sources": [
    "early_watch"
   ]
+ },
+ "rwarx/opencode-computer-use": {
+  "first_seen": "2026-12-13",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "onurislam/weyaChain": {
+  "first_seen": "2026-12-13",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "akkupratap323/clinic-computer-use-agent": {
+  "first_seen": "2026-12-13",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "Jamaassn/kovium-core": {
+  "first_seen": "2026-12-13",
+  "sources": [
+   "new_projects"
+  ]
  }
 }

@@ -1,4 +1,4 @@
-# Bardzo wczesny radar - 2026-12-12
+# Bardzo wczesny radar - 2026-12-13
 
 Heurystyka: nowe prace arXiv o dowodzie (uzytecznej) pracy z sygnalami budowy lancucha i mlode repozytoria przed mainnetem. Nie jest to ocena inwestycyjna.
 
@@ -12,5 +12,5 @@ Heurystyka: nowe prace arXiv o dowodzie (uzytecznej) pracy z sygnalami budowy la
 
 | score | age_days | stars | flags | repo | description | url |
 |---|---|---|---|---|---|---|
-| 5 | 43 | 3 | paper,genesis,net,miner | VibeHash/vibehash | Vibe Hash: a proof-of-useful-work cryptocurrency testnet where miners train AI m | https://github.com/VibeHash/vibehash |
-| 3 | 4 | 1 | miner | banksythequantLab/agent-coin | Agent Coin (AGC): a small proof-of-work blockchain where AI agents earn by minin | https://github.com/banksythequantLab/agent-coin |
+| 5 | 44 | 3 | paper,genesis,net,miner | VibeHash/vibehash | Vibe Hash: a proof-of-useful-work cryptocurrency testnet where miners train AI m | https://github.com/VibeHash/vibehash |
+| 3 | 5 | 1 | miner | banksythequantLab/agent-coin | Agent Coin (AGC): a small proof-of-work blockchain where AI agents earn by minin | https://github.com/banksythequantLab/agent-coin |
