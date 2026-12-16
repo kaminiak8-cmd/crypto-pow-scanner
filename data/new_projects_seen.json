@@ -202,5 +202,7 @@
  "Jamaassn/kovium-core": "2026-12-13",
  "lataris-network/lataris": "2026-12-16",
  "CovexStudio/Covex": "2026-12-16",
- "silarhi/cap-bundle": "2026-12-16"
+ "silarhi/cap-bundle": "2026-12-16",
+ "cloud-iam/Keycloak-Captcha": "2026-12-16",
+ "Orstkhoy/the-coin": "2026-12-16"
 }

@@ -1225,5 +1225,17 @@
   "sources": [
    "new_projects"
   ]
+ },
+ "cloud-iam/Keycloak-Captcha": {
+  "first_seen": "2026-12-16",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "Orstkhoy/the-coin": {
+  "first_seen": "2026-12-16",
+  "sources": [
+   "new_projects"
+  ]
  }
 }
