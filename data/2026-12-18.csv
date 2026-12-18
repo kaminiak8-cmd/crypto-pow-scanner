@@ -1,0 +1,26 @@
+date,coin,name,price,market_cap,volume_24h,commits_90d,authors_90d,score,repo
+2026-12-18,VRSC,Verus,0.180606,14668676,8.17,174,5,59.3101,https://github.com/VerusCoin/VerusCoin
+2026-12-18,FIRO,Firo,0.564641,10942220,160590.0,64,8,46.7912,https://github.com/firoorg/firo
+2026-12-18,ERG,Ergo,0.148758,12433748,84364.0,114,4,36.6744,https://github.com/ergoplatform/ergo
+2026-12-18,PPC,Peercoin,0.262004,8018431,321.42,33,3,12.3466,https://github.com/peercoin/peercoin
+2026-12-18,DCR,Decred,7.46,132358982,1129942.0,112,9,7.6157,https://github.com/decred/dcrd
+2026-12-18,ZANO,Zano,2.13,33062765,7632.58,75,3,6.8052,https://github.com/hyle-team/zano
+2026-12-18,CKB,Nervos Network,0.0013751,68823960,12180794.0,41,6,3.5743,https://github.com/nervosnetwork/ckb
+2026-12-18,DASH,Dash,27.75,357136642,28235121.0,188,5,2.632,https://github.com/dashpay/tenderdash
+2026-12-18,ARRR,Pirate Chain,0.188521,36990602,385651.0,44,2,2.379,https://github.com/PirateNetwork/pirate
+2026-12-18,XMR,Monero,356.78,6728837752,45605783.0,500,31,2.3035,https://github.com/monero-project/monero
+2026-12-18,XVG,Verge,0.00161937,26751700,641969.0,45,1,1.6821,https://github.com/vergecurrency/verge
+2026-12-18,MWC,MimbleWimbleCoin,9.76,107552608,24935.0,57,3,1.5899,https://github.com/mwcproject/mwc-node
+2026-12-18,PEARL,Pearl,1.6,658390480,8655247.0,54,8,0.6561,https://github.com/pearl-research-labs/pearl
+2026-12-18,QRL,Quantum Resistant Ledger,1.69,132298350,48857.0,21,2,0.3175,https://github.com/theQRL/QRL
+2026-12-18,DGB,DigiByte,0.00214488,39910136,1859148.0,6,2,0.3007,https://github.com/DigiByte-Core/DGBio
+2026-12-18,ETC,Ethereum Classic,4.67,743704240,16311707.0,24,4,0.1291,https://github.com/ethereumclassic/ethereumclassic.github.io
+2026-12-18,LTC,Litecoin,40.7,3172569543,237392516.0,52,6,0.0983,https://github.com/litecoin-project/litecoin
+2026-12-18,DOGE,Dogecoin,0.04578499,7200761507,459869697.0,34,9,0.0425,https://github.com/dogecoin/dogecoin
+2026-12-18,BSV,Bitcoin SV,13.48,271344066,3188604.0,9,1,0.0332,https://github.com/bitcoin-sv/bitcoin-sv
+2026-12-18,BDX,Beldex,0.067896,534553255,6150170.0,5,3,0.0281,https://github.com/Beldex-Coin/beldex
+2026-12-18,BTC,Bitcoin,44419.0,894489839027,28119520294.0,500,41,0.0229,https://github.com/bitcoin/bitcoin
+2026-12-18,KAS,Kaspa,0.02179832,607374249,6106003.0,0,0,0.0,https://github.com/kaspanet/kaspad
+2026-12-18,BCH,Bitcoin Cash,174.46,3513247020,83199509.0,0,0,0.0,https://github.com/bitcoincashorg/bitcoincash.org
+2026-12-18,ZEC,Zcash,640.76,10966050208,441154423.0,0,0,0.0,https://github.com/zcash/zcash
+2026-12-18,RVN,Ravencoin,0.00057662,9585312,1384586.0,0,0,0.0,https://github.com/RavenProject/Ravencoin
