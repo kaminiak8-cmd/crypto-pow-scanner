@@ -1,4 +1,4 @@
-# Bardzo wczesny radar - 2026-12-21
+# Bardzo wczesny radar - 2026-12-22
 
 Heurystyka: nowe prace arXiv o dowodzie (uzytecznej) pracy z sygnalami budowy lancucha i mlode repozytoria przed mainnetem. Nie jest to ocena inwestycyjna.
 
@@ -12,4 +12,4 @@ Heurystyka: nowe prace arXiv o dowodzie (uzytecznej) pracy z sygnalami budowy la
 
 | score | age_days | stars | flags | repo | description | url |
 |---|---|---|---|---|---|---|
-| 3 | 13 | 1 | miner | banksythequantLab/agent-coin | Agent Coin (AGC): a small proof-of-work blockchain where AI agents earn by minin | https://github.com/banksythequantLab/agent-coin |
+| 3 | 14 | 1 | miner | banksythequantLab/agent-coin | Agent Coin (AGC): a small proof-of-work blockchain where AI agents earn by minin | https://github.com/banksythequantLab/agent-coin |
