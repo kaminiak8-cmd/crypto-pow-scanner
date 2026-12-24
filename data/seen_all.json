@@ -1339,5 +1339,17 @@
   "sources": [
    "new_projects"
   ]
+ },
+ "pkia/switch-l4t-gpu": {
+  "first_seen": "2026-12-24",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "mayuur-naik/devmatch": {
+  "first_seen": "2026-12-24",
+  "sources": [
+   "new_projects"
+  ]
  }
 }
