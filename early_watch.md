@@ -1,4 +1,4 @@
-# Bardzo wczesny radar - 2026-12-25
+# Bardzo wczesny radar - 2026-12-26
 
 Heurystyka: nowe prace arXiv o dowodzie (uzytecznej) pracy z sygnalami budowy lancucha i mlode repozytoria przed mainnetem. Nie jest to ocena inwestycyjna.
 
@@ -6,10 +6,10 @@ Heurystyka: nowe prace arXiv o dowodzie (uzytecznej) pracy z sygnalami budowy la
 
 | score | date | title | signals | repos | url |
 |---|---|---|---|---|---|
-| 2 | 2026-10-19 | Proof-of-Machine-Learning-Inference: Mining Knowledge, Not Hashes | chain,mining |  | https://arxiv.org/abs/2610.26713 |
+| 4 | 2026-10-19 | Proof-of-Machine-Learning-Inference: Mining Knowledge, Not Hashes | chain,mining | tigerneil/awesome-ai-compute-verification | https://arxiv.org/abs/2610.26713 |
 
 ## Mlode repozytoria (do 45 dni)
 
 | score | age_days | stars | flags | repo | description | url |
 |---|---|---|---|---|---|---|
-| 2 | 17 | 1 | miner | banksythequantLab/agent-coin | Agent Coin (AGC): a small proof-of-work blockchain where AI agents earn by minin | https://github.com/banksythequantLab/agent-coin |
+| 2 | 18 | 1 | miner | banksythequantLab/agent-coin | Agent Coin (AGC): a small proof-of-work blockchain where AI agents earn by minin | https://github.com/banksythequantLab/agent-coin |
