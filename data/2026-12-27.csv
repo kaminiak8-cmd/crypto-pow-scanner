@@ -1,0 +1,27 @@
+date,coin,name,price,market_cap,volume_24h,commits_90d,authors_90d,score,repo
+2026-12-27,ERG,Ergo,0.154238,12900494,71944.0,92,4,28.526,https://github.com/ergoplatform/ergo
+2026-12-27,FIRO,Firo,0.602988,11706624,75083.0,48,6,24.6015,https://github.com/firoorg/firo
+2026-12-27,VRSC,Verus,0.865426,70321341,4006.38,180,6,15.3581,https://github.com/VerusCoin/VerusCoin
+2026-12-27,PPC,Peercoin,0.277251,8492260,10.81,33,3,11.6577,https://github.com/peercoin/peercoin
+2026-12-27,DCR,Decred,7.68,136220882,420501.0,109,8,6.4014,https://github.com/decred/dcrd
+2026-12-27,XVG,Verge,0.00151799,25080042,790412.0,66,2,5.2631,https://github.com/vergecurrency/verge
+2026-12-27,ZANO,Zano,2.16,33609706,101367.0,47,3,4.1952,https://github.com/hyle-team/zano
+2026-12-27,CKB,Nervos Network,0.00130184,65315620,6104568.0,39,6,3.5826,https://github.com/nervosnetwork/ckb
+2026-12-27,DASH,Dash,30.23,389158883,24324408.0,202,6,3.1144,https://github.com/dashpay/tenderdash
+2026-12-27,ARRR,Pirate Chain,0.16276,32179845,378108.0,34,2,2.1131,https://github.com/PirateNetwork/pirate
+2026-12-27,MWC,MimbleWimbleCoin,8.26,91019519,8754.27,57,3,1.8787,https://github.com/mwcproject/mwc-node
+2026-12-27,XMR,Monero,389.92,7349688051,40996049.0,500,26,1.7688,https://github.com/monero-project/monero
+2026-12-27,PEARL,Pearl,1.42,589591602,4536604.0,55,8,0.7463,https://github.com/pearl-research-labs/pearl
+2026-12-27,DGB,DigiByte,0.00228074,42454025,2400497.0,11,2,0.5182,https://github.com/DigiByte-Core/DGBio
+2026-12-27,BDX,Beldex,0.067277,529546470,8193314.0,17,7,0.2247,https://github.com/Beldex-Coin/beldex
+2026-12-27,ETC,Ethereum Classic,4.93,785328011,11577261.0,22,4,0.1121,https://github.com/ethereumclassic/ethereumclassic.github.io
+2026-12-27,QRL,Quantum Resistant Ledger,1.26,98506208,40528.0,10,1,0.1015,https://github.com/theQRL/QRL
+2026-12-27,LTC,Litecoin,42.62,3323884263,114049721.0,79,3,0.0713,https://github.com/litecoin-project/litecoin
+2026-12-27,DOGE,Dogecoin,0.04899079,7700806748,186921443.0,33,9,0.0386,https://github.com/dogecoin/dogecoin
+2026-12-27,BTC,Bitcoin,49941.0,1005011485780,12870822646.0,500,41,0.0204,https://github.com/bitcoin/bitcoin
+2026-12-27,BSV,Bitcoin SV,14.15,284881531,2138168.0,1,1,0.0035,https://github.com/bitcoin-sv/bitcoin-sv
+2026-12-27,ZEC,Zcash,807.74,13812489104,300115693.0,0,0,0.0,https://github.com/zcash/zcash
+2026-12-27,KAS,Kaspa,0.02463762,686612631,4136238.0,0,0,0.0,https://github.com/kaspanet/kaspad
+2026-12-27,BCH,Bitcoin Cash,187.19,3769197259,48178363.0,0,0,0.0,https://github.com/bitcoincashorg/bitcoincash.org
+2026-12-27,RVN,Ravencoin,0.00056633,9422982,1077228.0,0,0,0.0,https://github.com/RavenProject/Ravencoin
+2026-12-27,PEP,Pepecoin,6.762e-05,6942508,87013.0,0,0,0.0,https://github.com/pepecoinppc/pepecoin
