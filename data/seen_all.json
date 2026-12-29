@@ -1435,5 +1435,23 @@
   "sources": [
    "new_projects"
   ]
+ },
+ "ashlrai/spool": {
+  "first_seen": "2026-12-29",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "cyphercoin-project/cyphercoin-website": {
+  "first_seen": "2026-12-29",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "cyphercoin-project/cyphercoin-whitepaper": {
+  "first_seen": "2026-12-29",
+  "sources": [
+   "new_projects"
+  ]
  }
 }
