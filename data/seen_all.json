@@ -1459,5 +1459,17 @@
   "sources": [
    "new_projects"
   ]
+ },
+ "GCON-COMPUTE/gcon-sdk": {
+  "first_seen": "2027-01-01",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "Nakamoto-Q/Bitquantique": {
+  "first_seen": "2027-01-01",
+  "sources": [
+   "new_projects"
+  ]
  }
 }
