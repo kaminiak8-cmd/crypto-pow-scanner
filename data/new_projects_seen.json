@@ -243,5 +243,8 @@
  "cyphercoin-project/cyphercoin-whitepaper": "2026-12-29",
  "NMitchem/Sundial": "2026-12-31",
  "GCON-COMPUTE/gcon-sdk": "2027-01-01",
- "Nakamoto-Q/Bitquantique": "2027-01-01"
+ "Nakamoto-Q/Bitquantique": "2027-01-01",
+ "Curahash/curahash": "2027-01-02",
+ "jonoak/minimal-riemann-hypothesis": "2027-01-02",
+ "erebusid/erebusid": "2027-01-02"
 }

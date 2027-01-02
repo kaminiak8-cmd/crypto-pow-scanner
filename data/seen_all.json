@@ -1471,5 +1471,23 @@
   "sources": [
    "new_projects"
   ]
+ },
+ "Curahash/curahash": {
+  "first_seen": "2027-01-02",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "jonoak/minimal-riemann-hypothesis": {
+  "first_seen": "2027-01-02",
+  "sources": [
+   "new_projects"
+  ]
+ },
+ "erebusid/erebusid": {
+  "first_seen": "2027-01-02",
+  "sources": [
+   "new_projects"
+  ]
  }
 }
